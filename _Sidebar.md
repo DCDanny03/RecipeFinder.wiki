@@ -1,2 +1,2 @@
 # Recipe Finder Table of Contents
-* [Description]()
+* [Description](https://github.com/DCDanny03/RecipeFinder/wiki/The-RecipeFinder-Project)
