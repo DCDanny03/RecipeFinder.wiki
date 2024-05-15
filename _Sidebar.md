@@ -2,3 +2,4 @@
 * [Home](https://github.com/DCDanny03/RecipeFinder/wiki)
 * [Project Management Plan](https://github.com/DCDanny03/RecipeFinder/wiki/Project-Management-Plan)
 * [System Test Plan](https://github.com/DCDanny03/RecipeFinder/wiki/System-Test-Plan)
+* [Design Documents](https://github.com/DCDanny03/RecipeFinder/wiki/Design-Documents)
