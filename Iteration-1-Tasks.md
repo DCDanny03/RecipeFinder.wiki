@@ -12,8 +12,8 @@
 # Iteration 1B
 | Task                               | Issue # | Status       | Estimated Person Hours | Actual Person Hours | Comments |
 |------------------------------------|--------:|--------------|------------------------:|----------------------:|----------|
-| Front End Functionality            |     #22 | None    | 7                       | 4                     |          |
-| Back End Functionality             |     #17 | None    | 7                       | 10                    |          |
-| API Functionality                  |     #21 | None    | 5                       | 5                     |          |
-| Unit Testing                       |     #23 | None    | 3                       | 3                     |          |
-| Project Management Plan Updates    |     #22 | None    | 2                       | 2                     |          |
+| Front End Functionality            |     #NA | None    | 7                       | 4                     |          |
+| Back End Functionality             |     #NA | None    | 7                       | 10                    |          |
+| API Functionality                  |     #NA | None    | 5                       | 5                     |          |
+| Unit Testing                       |     #NA | None    | 3                       | 3                     |          |
+| Project Management Plan Updates    |     #NA | None    | 2                       | 2                     |          |
